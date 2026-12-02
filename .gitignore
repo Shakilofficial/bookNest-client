@@ -23,4 +23,7 @@ dist-ssr
 *.sw?
 
 .vercel
+
+# env files
+!.env.example
 config.bat
